@@ -1,0 +1,218 @@
+
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+  <head><script src="/docs/5.3/assets/js/color-modes.js"></script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.122.0">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+
+<link href="css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="apple-touch-icon" href="/docs/5.3/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
+<link rel="icon" href="/docs/5.3/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/docs/5.3/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="manifest" href="/docs/5.3/assets/img/favicons/manifest.json">
+<link rel="mask-icon" href="/docs/5.3/assets/img/favicons/safari-pinned-tab.svg" color="#712cf9">
+<link rel="icon" href="/docs/5.3/assets/img/favicons/favicon.ico">
+<meta name="theme-color" content="#712cf9">
+
+
+    <style>
+      .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+      }
+
+      @media (min-width: 768px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+
+      .b-example-divider {
+        width: 100%;
+        height: 3rem;
+        background-color: rgba(0, 0, 0, .1);
+        border: solid rgba(0, 0, 0, .15);
+        border-width: 1px 0;
+        box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+      }
+
+      .b-example-vr {
+        flex-shrink: 0;
+        width: 1.5rem;
+        height: 100vh;
+      }
+
+      .bi {
+        vertical-align: -.125em;
+        fill: currentColor;
+      }
+
+      .nav-scroller {
+        position: relative;
+        z-index: 2;
+        height: 2.75rem;
+        overflow-y: hidden;
+      }
+
+      .nav-scroller .nav {
+        display: flex;
+        flex-wrap: nowrap;
+        padding-bottom: 1rem;
+        margin-top: -1px;
+        overflow-x: auto;
+        text-align: center;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .btn-bd-primary {
+        --bd-violet-bg: #712cf9;
+        --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+
+        --bs-btn-font-weight: 600;
+        --bs-btn-color: var(--bs-white);
+        --bs-btn-bg: var(--bd-violet-bg);
+        --bs-btn-border-color: var(--bd-violet-bg);
+        --bs-btn-hover-color: var(--bs-white);
+        --bs-btn-hover-bg: #6528e0;
+        --bs-btn-hover-border-color: #6528e0;
+        --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+        --bs-btn-active-color: var(--bs-btn-hover-color);
+        --bs-btn-active-bg: #5a23c8;
+        --bs-btn-active-border-color: #5a23c8;
+      }
+
+      .bd-mode-toggle {
+        z-index: 1500;
+      }
+
+      .bd-mode-toggle .dropdown-menu .active .bi {
+        display: block !important;
+      }
+    </style>
+      <title>AnaSayfa-Futbol</title>
+    <link href="carousel.css" rel="stylesheet">
+    <link rel="icon" href="images/logo.png">
+  </head>
+  <body>
+    <div class="container">
+      <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+        <a href="#" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+          <img src="images/logo.png" width="60px" height="60px" alt="" class="rounded-circle">
+        </a>
+  
+        <ul class="nav nav-pills">
+          <li class="nav-item"><a href="index.html" class="nav-link active" aria-current="page">AnaSayfa</a></li>
+          <li class="nav-item"><a href="forma.html" class="nav-link">Formalar</a></li>
+          <li class="nav-item"><a href="hak.html" class="nav-link">Hakkımızda</a></li>
+          <li class="nav-item"><a href="ilet.html" class="nav-link">İletişim</a></li>
+        </ul>
+      </header>
+    </div>
+
+<main>
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/1.jpg" class="d-block w-100" alt="..."height="500px"width="400px">
+      </div>
+      <div class="carousel-item">
+        <img src="images/upscalemedia-transformed.png" class="d-block w-100" alt="..."height="500px"width="500px">
+      </div>
+      <div class="carousel-item">
+        <img src="images/Ekran Görüntüsü (3)_enhanced.png" class="d-block w-100" alt="..."height="500px"width="500px">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="container marketing">
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+      <div class="col-md-7">
+        <h2 class="featurette-heading fw-normal lh-1">Galatasaray</h2>
+        <p class="lead">Galatasaray, Türkiye'nin en köklü ve en başarılı spor kulüplerinden biridir. 1905 yılında İstanbul'da kurulan bu kulüp, adını kurucularından Galatasaray Lisesi'nden alır. Kulübün renkleri sarı ve kırmızı olup, simgesi ise aslan figürüdür. Galatasaray, futbol dışında basketbol, voleybol ve diğer pek çok spor dalında da faaliyet göstermektedir.</p>
+      </div>
+      <div class="col-md-5">
+        <img src="images/1.jpg" width="500px" height="250px" alt="">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading fw-normal lh-1">Fenerbahçe</h2>
+        <p class="lead">Fenerbahçe, Türkiye'nin en büyük ve en köklü spor kulüplerinden biridir. 1907 yılında İstanbul'da kurulan kulüp, futbol dışında basketbol, voleybol gibi birçok farklı branşta da faaliyet göstermektedir. Renkleri sarı ve lacivert olan Fenerbahçe, Türk sporunun en başarılı ve en çok taraftara sahip kulüplerinden biridir.</p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="images/upscalemedia-transformed.png" width="500px" height="250px" alt="">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+      <div class="col-md-7">
+        <h2 class="featurette-heading fw-normal lh-1">Beşiktaş</h2>
+        <p class="lead">Beşiktaş, Türkiye'nin en köklü ve en başarılı spor kulüplerinden biridir. 1903 yılında kurulan Beşiktaş Jimnastik Kulübü, futbolun yanı sıra basketbol, voleybol gibi birçok spor dalında da faaliyet göstermektedir. Siyah-beyaz renkleriyle tanınan Beşiktaş, taraftar grubu ve tarihsel başarılarıyla da oldukça bilinen bir kulüptür.</p>
+      </div>
+      <div class="col-md-5">
+        <img src="images/Ekran Görüntüsü (3)_enhanced.png" width="500px" height="250px" alt="">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading fw-normal lh-1">Trabzonspor</h2>
+        <p class="lead">Trabzonspor, 2 Ağustos 1967'de kurulan ve Türkiye Süper Ligi'nde mücadele eden köklü bir futbol kulübüdür. Renkleri bordo-mavi, lakabı "Karadeniz Fırtınası"dır. 7 Süper Lig, 9 Türkiye Kupası ve 10 Süper Kupa şampiyonluğu bulunmaktadır. İstanbul dışından şampiyon olan ilk takım olarak Anadolu futbolunun en büyük temsilcilerindendir. Maçlarını Papara Park’ta oynar. Ezeli rakibi Fenerbahçe’dir ve taraftarları "Bize Her Yer Trabzon" sloganıyla bilinir.</p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="images/tslogo.png" width="500px" height="250px" alt="">
+      </div>
+    </div>
+
+  </div>
+
+  <div class="container">
+    <footer class="py-3 my-4">
+      <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">AnaSayfa</a></li>
+        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Hakkımızda</a></li>
+        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">İletişim</a></li>
+      </ul>
+      <p class="text-center text-body-secondary">© 2025 Company, Inc</p>
+    </footer>
+  </div>
+
+</main>
+<script src="js/bootstrap.min.js"></script>
+
+    </body>
+</html>
